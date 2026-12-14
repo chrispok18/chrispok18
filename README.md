@@ -2,6 +2,7 @@
 <h3 align="center">Cloud &amp; DevOps Engineer · AWS · Azure · Terraform · Kubernetes · CI/CD · Agentic AI</h3>
 
 <p align="center">
+  <a href="https://chrispok18.github.io"><img src="https://img.shields.io/badge/Portfolio-chrispok18.github.io-2EA44F?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
   <a href="https://linkedin.com/in/caryee"><img src="https://img.shields.io/badge/LinkedIn-caryee-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://medium.com/@chrispok18"><img src="https://img.shields.io/badge/Medium-@chrispok18-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
   <a href="mailto:aryeechris18@gmail.com"><img src="https://img.shields.io/badge/Email-aryeechris18%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
@@ -92,6 +93,12 @@
 - ☁️ **AWS Cloud Bootcamp 2025**, CloudSec Network
 - 🐧 **Linux Professional**, **Security Pro**, **Hybrid Server Pro**, **Client Pro** and **PC Pro**, all TestOut (CompTIA-aligned)
 - 🔐 **Google Cybersecurity**, Coursera
+
+---
+
+### 🌐 Portfolio & CV
+
+See my full portfolio at **[chrispok18.github.io](https://chrispok18.github.io)**, or download my **[CV (PDF)](https://chrispok18.github.io/Christian_Aryee_CV.pdf)**.
 
 ---
 

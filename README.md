@@ -28,18 +28,18 @@
 |---|---|---|
 | 🐾 [**petclinic-platform**](https://github.com/chrispok18/petclinic-platform) | DMI final project: EKS platform for 8 Spring Boot microservices with Terraform modules (VPC, EKS, RDS, ECR, IRSA, GitHub OIDC), dev/prod environments, S3 remote state, ArgoCD app-of-apps GitOps, External Secrets, Prometheus/Grafana and Zipkin tracing | `Terraform` `EKS` `Helm` `ArgoCD` `Claude Code` |
 | 🪨 [**project-bedrock**](https://github.com/chrispok18/project-bedrock) | AltSchool capstone: EKS cluster and VPC via Terraform modules, retail-store microservices deployed with Kustomize, `terraform plan`/`apply` automated in GitHub Actions | `EKS` `Terraform` `Kustomize` `GitHub Actions` |
-| ⚡ [**StartTech**](https://github.com/chrispok18/StartTech-Christian-1017) · [infra](https://github.com/chrispok18/StartTech-infra-Christian-1017) | Full-stack app on AWS: React on S3 + CloudFront, Go API on an EC2 Auto Scaling Group behind an ALB, ElastiCache Redis, CI/CD with rolling ASG deploys, CloudWatch dashboards and alarms, runbook | `Terraform` `ALB/ASG` `CloudFront` `GitHub Actions` |
+| ⚡ [**StartTech**](https://github.com/chrispok18/StartTech-Christian-1017) · [infra](https://github.com/chrispok18/StartTech-infra-Christian-1017) | Full-stack app on AWS: React on S3 + CloudFront, Go API on an EC2 Auto Scaling Group behind an ALB, ElastiCache Redis, CI/CD with govulncheck and rolling ASG deploys, CloudWatch Logs, runbook | `Terraform` `ALB/ASG` `CloudFront` `GitHub Actions` |
 | 📚 [**devops-micro-internship**](https://github.com/chrispok18/devops-micro-internship-pravinmishra) | 13 weeks of graded labs: three-tier Book Review app on AWS and Azure, HA two-tier app, Azure DevOps pipelines, Ansible, Docker, Kubernetes, plus AI triage skills | `AWS` `Azure` `Ansible` `Azure DevOps` `K8s` |
-| 🐳 [**container-assessment**](https://github.com/chrispok18/container-assessment) | Go API containerised with a multi-stage Dockerfile, Docker Compose locally, then Kubernetes on kind with MongoDB persistence and NGINX Ingress | `Docker` `Compose` `kind` `Ingress` |
+| ☁️ [**infra-epicbook**](https://github.com/chrispok18/infra-epicbook) | Azure infrastructure repo for EpicBook: VNet with 3 subnets and least-privilege NSGs, 2 VMs, private MySQL Flexible Server; Azure DevOps pipeline validate → plan → **manual approval** → apply the saved plan | `Terraform` `Azure` `Azure DevOps` `NSGs` |
 | 🏢 [**month-one-assessment**](https://github.com/chrispok18/month-one-assessment) | TechCorp HA web stack in 100% Terraform: VPC across 2 AZs, dual NAT, bastion, Apache web tier, PostgreSQL, ALB health checks | `Terraform` `VPC` `ALB` `EC2` |
 
 <details>
-<summary><b>More from the DevOps Micro Internship</b></summary>
+<summary><b>More projects (DMI and AltSchool)</b></summary>
 
 - **Book Review App (AWS)**: five reusable Terraform modules, public and internal ALBs, MySQL Multi-AZ and a read replica, plus `tf-drift-check.sh`, a `/tf-drift-review` skill and a hook that blocks `terraform apply` on failed drift review
 - **Book Review App (Azure)**: VNet with three tiers, least-privilege NSGs, NAT Gateway, Key Vault and private MySQL Flexible Server
 - **HA two-tier app**: ALB + Auto Scaling (2–4) across 2 AZs + Multi-AZ RDS, with self-healing and AZ-loss tests
-- **[infra-epicbook](https://github.com/chrispok18/infra-epicbook)**: Terraform on Azure in its own Azure DevOps pipeline, paired with an Ansible app pipeline on a self-hosted agent
+- **[container-assessment](https://github.com/chrispok18/container-assessment)** (AltSchool): Go API in a multi-stage Docker image, Docker Compose, then Kubernetes on kind with MongoDB persistence and NGINX Ingress
 - **AI triage toolkit**: `/linux-triage`, `/pr-ready`, `/sprint-health` (Jira MCP), `/ansible-risk-review`, `/pipeline-triage`, `/k8s-triage`
 </details>
 
